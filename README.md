@@ -40,4 +40,4 @@
 ![Опис](image.jpg)
 
 :☑:
-:blue_heart:
+:💕:
